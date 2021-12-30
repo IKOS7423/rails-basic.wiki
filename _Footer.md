@@ -1,0 +1,1 @@
+![](https://github.com/IvanKOS7/rails-basic/blob/main/wiki_images/ER-diagram%20TestGuru.drawio.png)
